@@ -15,5 +15,5 @@ Method called before MSBuild compile target.
 * [Nuget explorer service](https://github.com/BlackGad/PS.Build/wiki/Nuget-explorer-service)
 * [Roslyn compilation service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-compilation-service)
 * [Roslyn semantic model service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-semantic-model-service)
-* Roslyn syntax tree service
+* [Roslyn syntax tree service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-syntax-tree-service)
 * Roslyn syntax node service
