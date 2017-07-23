@@ -1,7 +1,9 @@
 # Getting Started
 Attribute definition
 
-# Code references
+# References
+[Processing steps](https://github.com/BlackGad/PS.Build/wiki/Processing-steps)
+
 Adaptation attribute
 
 PreBuild method
