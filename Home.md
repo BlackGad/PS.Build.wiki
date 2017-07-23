@@ -6,3 +6,13 @@
 * [Adaptation attribute](https://github.com/BlackGad/PS.Build/wiki/Adaptation-attribute)
     * [PreBuild method](https://github.com/BlackGad/PS.Build/wiki/PreBuild-method)
     * [PostBuild method](https://github.com/BlackGad/PS.Build/wiki/PostBuild-method)
+
+# Services
+* Logger service
+* Explorer service
+* Artifactory service
+* Nuget explorer service
+* Roslyn compilation service
+* Roslyn semantic model service
+* Roslyn syntax tree service
+* Roslyn syntax node service
