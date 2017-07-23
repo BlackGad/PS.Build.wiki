@@ -26,4 +26,4 @@ Artifactory service
 
 [Roslyn syntax tree service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-syntax-tree-service)
 
-Roslyn syntax node service
+[Roslyn syntax node service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-syntax-node-service)
