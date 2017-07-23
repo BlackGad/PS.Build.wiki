@@ -25,7 +25,7 @@ public interface ILogger
 }
 ```
 
-Any **Critical** and **Error** messages will fail build process on [PreBuildAdaptationExecutionTask](https://github.com/BlackGad/PS.Build/blob/master/PS.Build.Tasks/Tasks/PreBuildAdaptationExecutionTask.cs) exit.
+Any **Critical** and **Error** message will fail build process on [PreBuildAdaptationExecutionTask](https://github.com/BlackGad/PS.Build/blob/master/PS.Build.Tasks/Tasks/PreBuildAdaptationExecutionTask.cs) exit.
 
 **Warning** will produce warning message in your build process.
 
