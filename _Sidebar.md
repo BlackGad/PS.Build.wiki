@@ -1,5 +1,5 @@
 # Getting Started
-[Attribute definition](https://github.com/BlackGad/PS.Build/wiki/Adaptation-attribute-definition)
+[Hello world](https://github.com/BlackGad/PS.Build/wiki/Hello-world)
 
 # References
 [Processing steps](https://github.com/BlackGad/PS.Build/wiki/Processing-steps)
