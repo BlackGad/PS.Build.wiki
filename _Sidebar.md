@@ -1,3 +1,4 @@
+# [Home](https://github.com/BlackGad/PS.Build/wiki)
 # Getting Started
 [Hello world](https://github.com/BlackGad/PS.Build/wiki/Hello-world)
 
