@@ -1,5 +1,5 @@
 # Getting Started
-* Attribute definition
+* [Hello world](https://github.com/BlackGad/PS.Build/wiki/Hello-world)
 
 # References
 * [Processing steps](https://github.com/BlackGad/PS.Build/wiki/Processing-steps)
