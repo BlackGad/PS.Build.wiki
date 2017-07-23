@@ -2,6 +2,6 @@
 Attribute definition
 
 # Code references
-Adaptation attribute reference
-PreBuild method reference
-PostBuild method reference
+Adaptation attribute
+PreBuild method
+PostBuild method
