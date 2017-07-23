@@ -1,5 +1,3 @@
-Whole process starts from C# attribute definition
-
 ```csharp
 [AttributeUsage(AttributeTargets.All)]
 [Designer("PS.Build.Adaptation")]
