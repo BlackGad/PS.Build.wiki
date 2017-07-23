@@ -4,5 +4,5 @@
 # References
 * [Processing steps](https://github.com/BlackGad/PS.Build/wiki/Processing-steps)
 * Adaptation attribute
-    * PreBuild method
+    * [PreBuild method](https://github.com/BlackGad/PS.Build/wiki/PreBuild-method)
     * PostBuild method
