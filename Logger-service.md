@@ -10,6 +10,7 @@ typeof(PS.Build.Services.ILogger)
 ```
 
 ## Definition
+Common interface
 ```csharp
 public interface ILogger
 {
