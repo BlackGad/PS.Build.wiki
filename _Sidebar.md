@@ -18,7 +18,7 @@
 
 Artifactory service
 
-Nuget explorer service
+[Nuget explorer service](https://github.com/BlackGad/PS.Build/wiki/Nuget-explorer-service)
 
 Roslyn compilation service
 
