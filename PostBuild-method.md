@@ -9,7 +9,7 @@ Any access modifier allowed
 ## Remarks
 Method called before MSBuild compile target. 
 ## Available services
-* Logger service 
+* [Logger service](https://github.com/BlackGad/PS.Build/wiki/Logger-service)
 * Explorer service 
 * Nuget explorer service
 * Roslyn compilation service
