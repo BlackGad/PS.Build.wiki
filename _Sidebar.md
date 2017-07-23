@@ -13,7 +13,7 @@
 # Services
 [Logger service](https://github.com/BlackGad/PS.Build/wiki/Logger-service)
 
-Explorer service
+[Explorer service](https://github.com/BlackGad/PS.Build/wiki/Explorer-service)
 
 Artifactory service
 
