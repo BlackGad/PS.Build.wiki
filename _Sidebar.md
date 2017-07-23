@@ -22,7 +22,7 @@ Artifactory service
 
 [Roslyn compilation service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-compilation-service)
 
-Roslyn semantic model service
+[Roslyn semantic model service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-semantic-model-service)
 
 Roslyn syntax tree service
 
