@@ -4,7 +4,7 @@
 # References
 [Processing steps](https://github.com/BlackGad/PS.Build/wiki/Processing-steps)
 
-[Adaptation attribute](https://github.com/BlackGad/PS.Build/wiki/Adaptation-attribute-definition)
+[Adaptation attribute](https://github.com/BlackGad/PS.Build/wiki/Adaptation-attribute)
 
 PreBuild method
 
