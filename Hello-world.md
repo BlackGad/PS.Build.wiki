@@ -4,7 +4,7 @@
 * Define PreBuild or PostBuild method in it.
 * Create new [C# console application](https://msdn.microsoft.com/en-us/library/0wc2kk78(v=vs.90).aspx) project. Name it **Application**
 * Add reference to [PS.Build.Tasks](https://www.nuget.org/packages/PS.Build.Tasks/) nuget package to **Application** project.
-* Use previosly defined attribute in **Application** project.
+* Use previosly defined in **Library** attribute in **Application** project.
 * Compile project.
 
 In output window you will see something like this:
