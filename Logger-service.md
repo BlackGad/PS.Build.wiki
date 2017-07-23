@@ -1,6 +1,9 @@
 ## Description
 Logger service allow produce and manage MSBuild logs for your adaptation.
 
+## Requirements
+* [PS.Build](https://www.nuget.org/packages/PS.Build/) nuget package reference
+
 ## Key
 ```csharp
 typeof(PS.Build.Services.ILogger)
@@ -28,3 +31,30 @@ Any **Critical** and **Error** messages will brake build process.
 
 **Debug** messages visible only in **Detailed** and **Diagnostic** MSBuild log level.
 
+## Example
+```csharp
+[AttributeUsage(AttributeTargets.Assembly, AllowMultiple = true)]
+[Designer("PS.Build.Adaptation")]
+public class AdaptationAttribute : Attribute
+{
+    #region Members
+    
+    private void PreBuild(IServiceProvider provider)
+    {
+        var logger = (ILogger)provider.GetService(typeof(ILogger));
+        logger.Debug("Debug from adaptation");
+        try
+        {
+            logger.Info("Info from adaptation");
+            logger.Warn("Warning from adaptation");
+            throw new Exception("Error from adaptation");
+        }
+        catch (Exception e)
+        {
+            logger.Error(e.GetBaseException().Message);
+        }
+    }
+    
+    #endregion
+}
+```
