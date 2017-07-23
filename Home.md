@@ -1,7 +1,8 @@
 # Getting Started
 * Attribute definition
 
-# Code references
+# References
+* Processing steps
 * Adaptation attribute
     * PreBuild method
     * PostBuild method
