@@ -1,0 +1,19 @@
+## Signature
+```csharp
+void PreBuild(IServiceProvider provider)
+{
+    //...
+}
+```
+Any access modifier allowed
+## Remarks
+Method called before MSBuild compile target. 
+## Available services
+* Logger service 
+* Explorer service 
+* Artifactory service 
+* Nuget explorer service
+* Roslyn compilation service
+* Roslyn semantic model service
+* Roslyn syntax tree service
+* Roslyn syntax node service
