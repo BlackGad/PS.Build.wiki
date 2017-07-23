@@ -12,7 +12,7 @@ Type definition [page](https://github.com/BlackGad/PS.Build/blob/master/PS.Build
 typeof(PS.Build.Services.IExplorer)
 ```
 ## Example
-
+Copy all compiled items after build to target folder with same file structure
 ```csharp
 [AttributeUsage(AttributeTargets.Assembly, AllowMultiple = true)]
 [Designer("PS.Build.Adaptation")]
@@ -20,7 +20,7 @@ public class AdaptationAttribute : Attribute
 {
     #region Members
 
-    private void PreBuild(IServiceProvider provider)
+    private void PostBuild(IServiceProvider provider)
     {
         var explorer = (IExplorer)provider.GetService(typeof(IExplorer));
         foreach (var compileItem in explorer.Items[BuildItem.Compile])
