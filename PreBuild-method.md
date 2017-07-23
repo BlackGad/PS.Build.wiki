@@ -12,7 +12,7 @@ Method called before MSBuild compile target.
 * [Logger service](https://github.com/BlackGad/PS.Build/wiki/Logger-service)
 * [Explorer service](https://github.com/BlackGad/PS.Build/wiki/Explorer-service)
 * Artifactory service 
-* Nuget explorer service
+* [Nuget explorer service](https://github.com/BlackGad/PS.Build/wiki/Nuget-explorer-service)
 * Roslyn compilation service
 * Roslyn semantic model service
 * Roslyn syntax tree service
