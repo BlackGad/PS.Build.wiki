@@ -1,0 +1,1 @@
+Whole process starts from C# [adaptation attribute](https://github.com/BlackGad/PS.Build/wiki/Adaptation-attribute) definition
