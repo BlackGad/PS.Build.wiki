@@ -25,12 +25,19 @@ public class AdaptationAttribute : Attribute
         var explorer = (IExplorer)provider.GetService(typeof(IExplorer));
         foreach (var compileItem in explorer.Items[BuildItem.Compile])
         {
-            var copyDirectory = Path.Combine(explorer.Directories[BuildDirectory.Target],
-                                             compileItem.RelativeDir);
-            if (!Directory.Exists(copyDirectory)) Directory.CreateDirectory(copyDirectory);
+            try
+            {
+                var copyDirectory = Path.Combine(explorer.Directories[BuildDirectory.Target],
+                                                 compileItem.RelativeDir);
+                if (!Directory.Exists(copyDirectory)) Directory.CreateDirectory(copyDirectory);
 
-            var copyPath = Path.Combine(copyDirectory, compileItem.Filename + compileItem.Extension);
-            File.Copy(compileItem.FullPath, copyPath, true);
+                var copyPath = Path.Combine(copyDirectory, compileItem.Filename + compileItem.Extension);
+                File.Copy(compileItem.FullPath, copyPath, true);
+            }
+            catch
+            {
+                //Nothing
+            }
         }
     }
 
