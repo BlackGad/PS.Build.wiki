@@ -6,6 +6,6 @@
 
 [Adaptation attribute](https://github.com/BlackGad/PS.Build/wiki/Adaptation-attribute)
 
-PreBuild method
+[PreBuild method](https://github.com/BlackGad/PS.Build/wiki/PreBuild-method)
 
 PostBuild method
