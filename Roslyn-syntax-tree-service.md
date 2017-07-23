@@ -1,19 +1,19 @@
 ## Description
-Gets Semantic model for syntax tree where current adaptation attribute was defined.
+Gets syntax tree where current adaptation attribute was defined.
 
 ## Definition
-Type definition [page](https://github.com/dotnet/roslyn/blob/d4dab355b96955aca5b4b0ebf6282575fad78ba8/src/Compilers/Core/Portable/Compilation/SemanticModel.cs).
+Type definition [page](https://github.com/dotnet/roslyn/blob/614299ff83da9959fa07131c6d0ffbc58873b6ae/src/Compilers/Core/Portable/Syntax/SyntaxTree.cs).
 
 ## Requirements
 * [Microsoft.CodeAnalysis](https://www.nuget.org/packages/Microsoft.CodeAnalysis/) nuget package reference
 
 ## Key
 ```csharp
-typeof(Microsoft.CodeAnalysis.SemanticModel)
+typeof(Microsoft.CodeAnalysis.SyntaxTree)
 ```
 
 ## Example
-Prints information about current semantic model language
+Prints syntax tree file source path
 ```csharp
 [AttributeUsage(AttributeTargets.Assembly, AllowMultiple = true)]
 [Designer("PS.Build.Adaptation")]
@@ -23,10 +23,10 @@ public class AdaptationAttribute : Attribute
 
     private void PreBuild(IServiceProvider provider)
     {
-        var model = (SemanticModel)provider.GetService(typeof(SemanticModel));
+        var tree = (SyntaxTree)provider.GetService(typeof(SyntaxTree));
         if (Debugger.IsAttached)
         {
-            Debug.WriteLine(model.Language);
+            Debug.WriteLine(tree.FilePath);
         }
     }
 
