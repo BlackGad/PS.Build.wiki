@@ -25,7 +25,7 @@ public interface ILogger
 }
 ```
 
-Any **Critical** and **Error** messages will brake build process.
+Any **Critical** and **Error** messages will break build process.
 
 **Warning** will produce warning message in your build process.
 
