@@ -11,7 +11,7 @@
 [PostBuild method](https://github.com/BlackGad/PS.Build/wiki/PostBuild-method)
 
 # Services
-Logger service
+[Logger service](https://github.com/BlackGad/PS.Build/wiki/Logger-service)
 
 Explorer service
 
