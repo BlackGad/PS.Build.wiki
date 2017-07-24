@@ -1,6 +1,12 @@
 ## Description
 Add ability to explore installed packages in solution.
 
+### Members
+![][holder] ![][holder] | Name          |Description
+------------------------|---------------|-----------
+![][method]             | `FindPackage` | Returns Nuget package information for package that was already installed (Any project in solution). 
+
+
 ## Definition
 Type definition [page](https://github.com/BlackGad/PS.Build/blob/master/PS.Build/Services/INugetExplorer.cs).
 
@@ -36,3 +42,5 @@ public class AdaptationAttribute : Attribute
     #endregion
 }
 ```
+[method]: https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg
+[holder]: https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/Placeholder.png
