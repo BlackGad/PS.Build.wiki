@@ -22,7 +22,7 @@ typeof(PS.Build.Services.ILogger)
 ```
 
 ## Example
-Shows all kinds of message logging
+Shows all kinds of message log
 ```csharp
 [AttributeUsage(AttributeTargets.Assembly, AllowMultiple = true)]
 [Designer("PS.Build.Adaptation")]
