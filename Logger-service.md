@@ -1,5 +1,5 @@
 ## Description
-Logger service allow produce and manage MSBuild logs for your adaptation.
+Logger service allow produce MSBuild logs.
 ### Methods
 ![][holder] ![][holder] | Name      |Description
 --------------------|-----------|-----------
