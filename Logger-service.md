@@ -1,14 +1,14 @@
 ## Description
 Logger service allow produce and manage MSBuild logs for your adaptation.
 ### Methods
-Name                           | Description
------------------------------- | -----------
-![alt text][method] *Debug*    | Log debug message. Message is visible only in **Detailed** and **Diagnostic** MSBuild log level.
-![alt text][method] *Info*     | Log generic build output message.
-![alt text][method] *Warn*     | Log warning. Will produce warning to build output.
-![alt text][method] *Info*     | Log generic build output message.
-![alt text][method] *Error*    | Log generic error. Break MSBuild build process on task end. Will produce error to build output.
-![alt text][method] *Critical* | Log debug message. Message is visible only for detailed and diagnostic log level.
+![alt text][holder] | Name      |Description
+--------------------|-----------|-----------
+![alt text][method] | *Debug*   | Log debug message. Message is visible only in **Detailed** and **Diagnostic** MSBuild log level.
+![alt text][method] | *Info*    | Log generic build output message.
+![alt text][method] | *Warn*    | Log warning. Will produce warning to build output.
+![alt text][method] | *Info*    | Log generic build output message.
+![alt text][method] | *Error*   | Log generic error. Break MSBuild build process on task end. Will produce error to build output.
+![alt text][method] |*Critical* |Log debug message. Message is visible only for detailed and diagnostic log level.
 
 ## Definition
 Type definition [page](https://github.com/BlackGad/PS.Build/blob/master/PS.Build/Services/ILogger.cs).
@@ -51,3 +51,4 @@ public class AdaptationAttribute : Attribute
 ```
 
 [method]: https://i-msdn.sec.s-msft.com/dynimg/IC91302.jpeg "Method"
+[holder]: https://i-msdn.sec.s-msft.com/dynimg/IC91302.jpeg "Method"
