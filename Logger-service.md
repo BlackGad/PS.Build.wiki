@@ -50,5 +50,5 @@ public class AdaptationAttribute : Attribute
 }
 ```
 
-[method]: https://i-msdn.sec.s-msft.com/dynimg/IC91302.jpeg "Method"
+[method]: https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg
 [holder]: https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/Placeholder.png
