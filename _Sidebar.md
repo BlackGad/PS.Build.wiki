@@ -16,7 +16,7 @@
 
 [Explorer service](https://github.com/BlackGad/PS.Build/wiki/Explorer-service)
 
-Artifactory service
+[Artifactory service](https://github.com/BlackGad/PS.Build/wiki/Artifactory-service)
 
 [Nuget explorer service](https://github.com/BlackGad/PS.Build/wiki/Nuget-explorer-service)
 
