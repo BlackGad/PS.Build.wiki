@@ -12,14 +12,13 @@ Add ability to explore installed packages in solution.
   <tr>
     <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
     <td>FindPackage</td> 
-    <td>
-Search for Nuget package that was already installed (Any project in solution)
-<dl>
-<dt>packageID : string</dt>
-<dd>Nuget package ID</dd>
-<dt>Return: INugetPackage</dt>
-<dd>Installed package information or null if package was not found.</dd>
-</dl>
+    <td>Search for Nuget package that was already installed (Any project in solution)
+      <dl>
+        <dt>packageID : string</dt>
+        <dd>Nuget package ID</dd>
+        <dt>Return: INugetPackage</dt>
+        <dd>Installed package information or null if package was not found.</dd>
+      </dl>
     </td>
   </tr>
 </table>
