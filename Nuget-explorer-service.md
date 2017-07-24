@@ -1,8 +1,7 @@
 ## Description
 Add ability to explore installed packages in solution.
 
-### Members
-<dl>
+### INugetExplorer reference
 <table>
   <col width="50">
   <tr>
@@ -12,14 +11,21 @@ Add ability to explore installed packages in solution.
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
-    <td>FindPackage(string)</td> 
-    <td>Returns Nuget package information for package that was already installed (Any project in solution)</td>
+    <td>FindPackage</td> 
+    <td>
+Search for Nuget package that was already installed (Any project in solution)
+<dl>
+<dt>packageID : string</dt>
+<dd>Nuget package ID</dd>
+<dt>Return: INugetPackage</dt>
+<dd>Installed package information or null if package was not found.</dd>
+</dl>
+    </td>
   </tr>
 </table>
-</dl>
 
-## Definition
-Type definition [page](https://github.com/BlackGad/PS.Build/blob/master/PS.Build/Services/INugetExplorer.cs).
+### INugetPackage reference
+
 
 ## Requirements
 * [PS.Build](https://www.nuget.org/packages/PS.Build/) nuget package reference
