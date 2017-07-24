@@ -3,12 +3,12 @@ Logger service allow produce and manage MSBuild logs for your adaptation.
 ### Methods
 ![][holder] ![][holder] | Name      |Description
 --------------------|-----------|-----------
-![][method] | *Debug*   | Log debug message. Message is visible only in **Detailed** and **Diagnostic** MSBuild log level.
-![][method] | *Info*    | Log generic build output message.
-![][method] | *Warn*    | Log warning. Will produce warning to build output.
-![][method] | *Info*    | Log generic build output message.
-![][method] | *Error*   | Log generic error. Break MSBuild build process on task end. Will produce error to build output.
-![][method] |*Critical* |Log debug message. Message is visible only for detailed and diagnostic log level.
+![][method] | `Debug`    | Log debug message. Message is visible only in **Detailed** and **Diagnostic** MSBuild log level.
+![][method] | `Info`     | Log generic build output message.
+![][method] | `Warn`     | Log warning. Will produce warning to build output.
+![][method] | `Info`     | Log generic build output message.
+![][method] | `Error`    | Log generic error. Break MSBuild build process on task end. Will produce error to build output.
+![][method] | `Critical` |Log debug message. Message is visible only for detailed and diagnostic log level.
 
 ## Definition
 Type definition [page](https://github.com/BlackGad/PS.Build/blob/master/PS.Build/Services/ILogger.cs).
