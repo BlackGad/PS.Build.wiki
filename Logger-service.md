@@ -1,11 +1,14 @@
 ## Description
 Logger service allow produce and manage MSBuild logs for your adaptation.
-
-Any **Critical** and **Error** message will fail build process on [PreBuildAdaptationExecutionTask](https://github.com/BlackGad/PS.Build/blob/master/PS.Build.Tasks/Tasks/PreBuildAdaptationExecutionTask.cs) or [PostBuildAdaptationExecutionTask](https://github.com/BlackGad/PS.Build/blob/master/PS.Build.Tasks/Tasks/PostBuildAdaptationExecutionTask.cs) exit.
-
-**Warning** will produce warning message in your build process.
-
-**Debug** messages visible only in **Detailed** and **Diagnostic** MSBuild log level.
+### Methods
+Name                           | Description
+------------------------------ | -----------
+![alt text][method] *Debug*    | Log debug message. Message is visible only in **Detailed** and **Diagnostic** MSBuild log level.
+![alt text][method] *Info*     | Log generic build output message.
+![alt text][method] *Warn*     | Log warning. Will produce warning to build output.
+![alt text][method] *Info*     | Log generic build output message.
+![alt text][method] *Error*    | Log generic error. Break MSBuild build process on task end. Will produce error to build output.
+![alt text][method] *Critical* | Log debug message. Message is visible only for detailed and diagnostic log level.
 
 ## Definition
 Type definition [page](https://github.com/BlackGad/PS.Build/blob/master/PS.Build/Services/ILogger.cs).
@@ -46,3 +49,5 @@ public class AdaptationAttribute : Attribute
     #endregion
 }
 ```
+
+[method]: https://i-msdn.sec.s-msft.com/dynimg/IC91302.jpeg "Method"
