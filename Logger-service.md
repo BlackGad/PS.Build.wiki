@@ -1,7 +1,7 @@
 ## Description
 Logger service allow produce and manage MSBuild logs for your adaptation.
 
-Any **Critical** and **Error** message will fail build process on [PreBuildAdaptationExecutionTask](https://github.com/BlackGad/PS.Build/blob/master/PS.Build.Tasks/Tasks/PreBuildAdaptationExecutionTask.cs) exit.
+Any **Critical** and **Error** message will fail build process on [PreBuildAdaptationExecutionTask](https://github.com/BlackGad/PS.Build/blob/master/PS.Build.Tasks/Tasks/PreBuildAdaptationExecutionTask.cs) or [PostBuildAdaptationExecutionTask](https://github.com/BlackGad/PS.Build/blob/master/PS.Build.Tasks/Tasks/PostBuildAdaptationExecutionTask.cs) exit.
 
 **Warning** will produce warning message in your build process.
 
