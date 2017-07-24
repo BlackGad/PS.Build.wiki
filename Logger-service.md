@@ -1,6 +1,6 @@
 ## Description
 Logger service allow produce MSBuild logs.
-### Methods
+### Members
 ![][holder] ![][holder] | Name      |Description
 --------------------|-----------|-----------
 ![][method] | `Debug`    | Log debug message. Message is visible only in **Detailed** and **Diagnostic** MSBuild log level.
