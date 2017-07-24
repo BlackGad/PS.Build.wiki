@@ -4,7 +4,7 @@ Add ability to explore installed packages in solution.
 ### Members
 <dl>
 <table>
-  <col width="16">
+  <col width="50">
   <tr>
     <th></th>
     <th>Name</th> 
