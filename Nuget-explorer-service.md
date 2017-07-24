@@ -4,13 +4,14 @@ Add ability to explore installed packages in solution.
 ### Members
 <dl>
 <table>
+  <col width="16">
   <tr>
     <th></th>
     <th>Name</th> 
     <th>Description</th>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg" width="16"/></td>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
     <td>FindPackage(string)</td> 
     <td>Returns Nuget package information for package that was already installed (Any project in solution)</td>
   </tr>
