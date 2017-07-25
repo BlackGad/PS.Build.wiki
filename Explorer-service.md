@@ -5,9 +5,8 @@ Explorer service helps to get information about build environment.
 Explorer service interface
 
 <table>
-  <colwidth="50">
   <tr>
-    <th></th>
+    <th width="50"></th>
     <th>Name</th>
     <th>Description</th>
   </tr>
