@@ -39,6 +39,102 @@ Explorer service interface
   </tr>
 </table>
 
+### IItem reference
+Wrapped MSBuild item.
+<table>
+  <tr>
+    <th width="45"></th>
+    <th>Name</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>AccessedTime</td>
+   <td>Contains the timestamp from the last time the item was accessed.<br/>
+        <b><i>Type : DateTime</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>CreatedTime</td>
+   <td>Contains the timestamp from when the item was created.<br/>
+        <b><i>Type : DateTime</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Directory</td>
+   <td>Contains the directory of the item, without the root directory.<br/>
+        <b><i>Type : string</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Extension</td>
+   <td>Contains the file name extension of the item.<br/>
+        <b><i>Type : string</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Filename</td>
+   <td>Contains the file name of the item, without the extension.<br/>
+        <b><i>Type : string</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>FullPath</td>
+   <td>Contains the full path of the item.<br/>
+        <b><i>Type : string</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Identity</td>
+   <td>The item specified in the Include attribute.<br/>
+        <b><i>Type : string</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Metadata</td>
+   <td>Metadata assigned to every item upon creation.<br/>
+        <b><i>Type : IReadOnlyDictionary&lt;string, string&gt;</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>ModifiedTime</td>
+   <td>Contains the timestamp from the last time the item was modified.<br/>
+        <b><i>Type : DateTime</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>RecursiveDir</td>
+   <td>If the Include attribute contains the wildcard **, this metadata specifies the part of the path that replaces the
+wildcard. For more information on wildcards,
+How to: Select the Files to Build.<br/>
+        <b><i>Type : string</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>RelativeDir</td>
+   <td>Contains the path specified in the Include attribute, up to the final backslash (\).<br/>
+        <b><i>Type : string</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>RootDir</td>
+   <td>Contains the root directory of the item.<br/>
+        <b><i>Type : string</i></b>
+   </td>
+  </tr>
+</table>
+
 ### BuildDirectory reference
 Specifies enumerated constants used to retrieve directory paths to MSBuild special folders.
 <table>
