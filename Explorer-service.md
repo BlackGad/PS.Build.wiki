@@ -1,8 +1,41 @@
 ## Description
 Explorer service helps to get information about build environment.
 
-## Definition
-Type definition [page](https://github.com/BlackGad/PS.Build/blob/master/PS.Build/Services/IExplorer.cs).
+### IExplorer reference
+Explorer service interface
+
+<table>
+  <colwidth="50">
+  <tr>
+    <th></th>
+    <th>Name</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Directories</td>
+   <td>Gets the path to the special folder that is identified by the specified enumeration.
+</td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Items</td>
+   <td>Gets MSBuild item list grouped by the specified enumeration.
+</td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Properties</td>
+   <td>Gets MSBuild specific properties that is identified by the specified enumeration.
+</td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>References</td>
+   <td>Gets MSBuild Refererence item list.
+</td>
+  </tr>
+</table>
 
 ## Requirements
 * [PS.Build](https://www.nuget.org/packages/PS.Build/) nuget package reference
