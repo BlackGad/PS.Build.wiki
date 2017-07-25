@@ -4,9 +4,8 @@ Logger service allow produce MSBuild logs.
 ### ILogger reference
 Logger provider service.
 <table>
-  <colwidth="50">
   <tr>
-    <th></th>
+    <th width=45></th>
     <th>Name</th>
     <th>Description</th>
   </tr>
