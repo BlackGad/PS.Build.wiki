@@ -6,7 +6,7 @@ Explorer service interface
 
 <table>
   <tr>
-    <th width="50"></th>
+    <th width="45"></th>
     <th>Name</th>
     <th>Description</th>
   </tr>
