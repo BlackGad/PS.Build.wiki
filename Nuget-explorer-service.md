@@ -4,9 +4,8 @@ Add ability to explore installed packages in solution.
 ### INugetExplorer reference
 Nuget explorer service povider.
 <table>
-  <colwidth="50">
   <tr>
-    <th></th>
+    <th width="45"></th>
     <th>Name</th>
     <th>Description</th>
   </tr>
@@ -27,28 +26,34 @@ Nuget explorer service povider.
 ### INugetPackage reference
 Represents generic Nuget package information.
 <table>
-  <colwidth="50">
   <tr>
-    <th></th>
+    <th width="45"></th>
     <th>Name</th>
     <th>Description</th>
   </tr>
   <tr>
    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
    <td>Folder</td>
-   <td>Gets stored folder.</td>
+   <td>Gets stored folder.<br/>
+        <b><i>Type : string</i></b>
+   </td>
   </tr>
   <tr>
    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
    <td>ID</td>
-   <td>Gets Nuget package ID.</td>
+   <td>Gets Nuget package ID.<br/>
+        <b><i>Type : string</i></b>
+   </td>
   </tr>
   <tr>
    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
    <td>Version</td>
-   <td>Gets Nuget package version.</td>
+   <td>Gets Nuget package version.<br/>
+        <b><i>Type : Version</i></b>
+   </td>
   </tr>
 </table>
+
 
 ## Requirements
 * [PS.Build](https://www.nuget.org/packages/PS.Build/) nuget package reference
