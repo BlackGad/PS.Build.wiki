@@ -2,21 +2,22 @@
 Add ability to explore installed packages in solution.
 
 ### INugetExplorer reference
+Nuget explorer service povider.
 <table>
-  <col width="50">
+  <colwidth="50">
   <tr>
     <th></th>
-    <th>Name</th> 
+    <th>Name</th>
     <th>Description</th>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
-    <td>FindPackage</td> 
-    <td>Search for Nuget package that was already installed (Any project in solution)
+    <td>FindPackage</td>
+    <td>Returns Nuget package information for package that was already installed (Any project in solution).
       <dl>
-        <dt>packageID : string</dt>
+        <dt>packageId : string</dt>
         <dd>Nuget package ID</dd>
-        <dt>Return: INugetPackage</dt>
+        <dt>Returns : INugetPackage</dt>
         <dd>Installed package information or null if package was not found.</dd>
       </dl>
     </td>
@@ -24,7 +25,30 @@ Add ability to explore installed packages in solution.
 </table>
 
 ### INugetPackage reference
-
+Represents generic Nuget package information.
+<table>
+  <colwidth="50">
+  <tr>
+    <th></th>
+    <th>Name</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Folder</td>
+   <td>Gets stored folder.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>ID</td>
+   <td>Gets Nuget package ID.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Version</td>
+   <td>Gets Nuget package version.</td>
+  </tr>
+</table>
 
 ## Requirements
 * [PS.Build](https://www.nuget.org/packages/PS.Build/) nuget package reference
