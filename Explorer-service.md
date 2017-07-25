@@ -3,7 +3,6 @@ Explorer service helps to get information about build environment.
 
 ### IExplorer reference
 Explorer service interface
-
 <table>
   <tr>
     <th width="45"></th>
@@ -11,30 +10,35 @@ Explorer service interface
     <th>Description</th>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
    <td>Directories</td>
-   <td>Gets the path to the special folder that is identified by the specified enumeration.
-</td>
+   <td>Gets the path to the special folder that is identified by the specified enumeration.<br/>
+        <b><i>Type : IReadOnlyDictionary&lt;BuildDirectory, string&gt;</i></b>
+   </td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
    <td>Items</td>
-   <td>Gets MSBuild item list grouped by the specified enumeration.
-</td>
+   <td>Gets MSBuild item list grouped by the specified enumeration.<br/>
+        <b><i>Type : IReadOnlyDictionary&lt;BuildItem, IReadOnlyList&lt;IItem&gt;&gt;</i></b>
+   </td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
    <td>Properties</td>
-   <td>Gets MSBuild specific properties that is identified by the specified enumeration.
-</td>
+   <td>Gets MSBuild specific properties that is identified by the specified enumeration.<br/>
+        <b><i>Type : IReadOnlyDictionary&lt;BuildProperty, string&gt;</i></b>
+   </td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
    <td>References</td>
-   <td>Gets MSBuild Refererence item list.
-</td>
+   <td>Gets MSBuild Refererence item list.<br/>
+        <b><i>Type : IReadOnlyList&lt;IItem&gt;</i></b>
+   </td>
   </tr>
 </table>
+
 
 ## Requirements
 * [PS.Build](https://www.nuget.org/packages/PS.Build/) nuget package reference
