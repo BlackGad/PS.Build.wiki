@@ -1,17 +1,66 @@
 ## Description
 Logger service allow produce MSBuild logs.
-### Members
-![][holder] ![][holder] | Name      |Description
---------------------|-----------|-----------
-![][method] | `Debug`    | Log debug message. Message is visible only in **Detailed** and **Diagnostic** MSBuild log level.
-![][method] | `Info`     | Log generic build output message.
-![][method] | `Warn`     | Log warning. Will produce warning to build output.
-![][method] | `Info`     | Log generic build output message.
-![][method] | `Error`    | Log generic error. Break MSBuild build process on task end. Will produce error to build output.
-![][method] | `Critical` |Log debug message. Message is visible only for detailed and diagnostic log level.
 
-## Definition
-Type definition [page](https://github.com/BlackGad/PS.Build/blob/master/PS.Build/Services/ILogger.cs).
+### ILogger reference
+Logger provider service.
+<table>
+  <colwidth="50">
+  <tr>
+    <th></th>
+    <th>Name</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
+    <td>Critical</td>
+    <td>Log critical error. Break MSBuild build process on task end. Will produce error to build output.
+      <dl>
+        <dt>message : string</dt>
+        <dd></dd>
+      </dl>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
+    <td>Debug</td>
+    <td>Log debug message. Message is visible only for detailed and diagnostic log level.
+      <dl>
+        <dt>message : string</dt>
+        <dd></dd>
+      </dl>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
+    <td>Error</td>
+    <td>Log generic error. Break MSBuild build process on task end. Will produce error to build output.
+      <dl>
+        <dt>message : string</dt>
+        <dd></dd>
+      </dl>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
+    <td>Info</td>
+    <td>Log generic build output message.
+      <dl>
+        <dt>message : string</dt>
+        <dd></dd>
+      </dl>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
+    <td>Warn</td>
+    <td>Log warning. Will produce warning to build output.
+      <dl>
+        <dt>message : string</dt>
+        <dd></dd>
+      </dl>
+    </td>
+  </tr>
+</table>
 
 ## Requirements
 * [PS.Build](https://www.nuget.org/packages/PS.Build/) nuget package reference
@@ -49,6 +98,3 @@ public class AdaptationAttribute : Attribute
     #endregion
 }
 ```
-
-[method]: https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg
-[holder]: https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/Placeholder.png
