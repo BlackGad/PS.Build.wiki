@@ -39,6 +39,126 @@ Explorer service interface
   </tr>
 </table>
 
+### BuildDirectory reference
+Specifies enumerated constants used to retrieve directory paths to MSBuild special folders.
+<table>
+  <tr>
+    <th width="45"></th>
+    <th>Name</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Solution</td>
+   <td>The directory of the solution (defined as drive + path); includes the trailing backslash '\'.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Project</td>
+   <td>The directory of the project (defined as drive + path); includes the trailing backslash '\'.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Target</td>
+   <td>The directory of the primary output file for the build (defined as drive + path); includes the trailing backslash
+'\'.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Intermediate</td>
+   <td>Path to the directory specified for intermediate files.</td>
+  </tr>
+</table>
+
+### BuildItem reference
+Specifies enumerated constants used to retrieve common MSBuild project items.
+<table>
+  <tr>
+    <th width="45"></th>
+    <th>Name</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Internal</td>
+   <td>Represents internal files that should have no role in the build process and will not be included to any MSBuild
+item list.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>None</td>
+   <td>Represents files that should have no role in the build process.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Compile</td>
+   <td>Represents the source files for the compiler.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>EmbeddedResource</td>
+   <td>Represents resources to be embedded in the generated assembly.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Resource</td>
+   <td>Embeds the file in a shared (by all files in the assembly with similar setting) assembly manifest resource named
+AppName.g.resources.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Content</td>
+   <td>Represents files that are not compiled into the project, but may be embedded or published together with it.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>AdditionalFiles</td>
+   <td>Represents additional files.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Page</td>
+   <td>Used to compile a xaml file into baml. The baml is then embedded with the same technique as Resource (i.e.
+available as `AppName.g.resources)</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>EntityDeploy</td>
+   <td>Represents files that will be deploed with EntityDeploy task</td>
+  </tr>
+</table>
+
+### BuildProperty reference
+Specifies enumerated constants used to retrieve common MSBuild properties.
+<table>
+  <tr>
+    <th width="45"></th>
+    <th>Name</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>ProjectFile</td>
+   <td>Represents project filename.</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Configuration</td>
+   <td>The configuration that you are building, either "Debug" or "Release."</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>Platform</td>
+   <td>The operating system you are building for. Valid values are "Any CPU", "x86", and "x64".</td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/enumeration.jpeg"/></td>
+   <td>RootNamespace</td>
+   <td>The root namespace to use when you name an embedded resource. This namespace is part of the embedded resource
+manifest name.</td>
+  </tr>
+</table>
+
 
 ## Requirements
 * [PS.Build](https://www.nuget.org/packages/PS.Build/) nuget package reference
