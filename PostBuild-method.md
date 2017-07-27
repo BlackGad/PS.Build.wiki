@@ -7,7 +7,7 @@ void PostBuild(IServiceProvider provider)
 ```
 Any access modifier allowed
 ## Remarks
-Method called before MSBuild compile target. 
+Method called after MSBuild compile target. 
 ## Available services
 * [Logger service](https://github.com/BlackGad/PS.Build/wiki/Logger-service)
 * [Explorer service](https://github.com/BlackGad/PS.Build/wiki/Explorer-service)
