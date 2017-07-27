@@ -17,7 +17,7 @@ Gets syntax node for syntax associated with current adaptation attribute.
 * If attribute target was **Enum** node type will be [EnumDeclarationSyntax](http://www.coderesx.com/roslyn/html/29A10857.htm)
 * If attribute target was **Interface** node type will be [InterfaceDeclarationSyntax](http://www.coderesx.com/roslyn/html/5E368557.htm)
 * If attribute target was **Struct** node type will be [StructDeclarationSyntax](http://www.coderesx.com/roslyn/html/D5D313BB.htm)
-
+* If attribute target was **Enum member** node type will be [EnumMemberDeclarationSyntax](http://www.coderesx.com/roslyn/html/37BC7345.htm)
 ## Requirements
 * [Microsoft.CodeAnalysis.CSharp](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/) nuget package reference
 
