@@ -20,7 +20,7 @@
 
 [Nuget explorer service](https://github.com/BlackGad/PS.Build/wiki/Nuget-explorer-service)
 
-Dynamic vault service
+[Dynamic vault service](https://github.com/BlackGad/PS.Build/wiki/Dynamic-vault-service)
 
 [Roslyn compilation service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-compilation-service)
 
