@@ -1,6 +1,18 @@
 ## Description
 Macro resolver service helps to resolve different macro values in any string.
 
+## Macro format
+Generic macro format is ```{key[.value][:format]}```
+Every macro handler could have additional custom format elements.
+
+## Built-in macro handlers
+* Explorer macro handler
+* Nuget explorer macro handler
+* Special directory macro handler
+* Environment macro handler
+* Time macro handler
+* Uid macro handler
+
 ### IMacroResolver reference
 Macro resolver service. Add possibility to resolve macro in strings.
 <table>
