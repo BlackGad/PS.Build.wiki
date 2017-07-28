@@ -33,3 +33,12 @@
 [Roslyn syntax tree service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-syntax-tree-service)
 
 [Roslyn syntax node service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-syntax-node-service)
+
+# Macro handlers
+
+Explorer macro handler
+Nuget explorer macro handler
+Special directory macro handler
+Environment macro handler
+Time macro handler
+Uid macro handler
