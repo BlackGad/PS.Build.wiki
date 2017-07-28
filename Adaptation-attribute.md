@@ -11,7 +11,7 @@ public class AdaptationAttribute : Attribute
 }
 ```
 
-System will recognize attribute as adaptation attribute if it marked with **[[DesignerAttribute](https://msdn.microsoft.com/en-us/library/system.componentmodel.designerattribute(v=vs.110).aspx)("PS.Build.Adaptation")]** attribute.
+System will recognize attribute as adaptation if it marked with **[[DesignerAttribute](https://msdn.microsoft.com/en-us/library/system.componentmodel.designerattribute(v=vs.110).aspx)("PS.Build.Adaptation")]** attribute.
 
 ## Limitations
 * Attribute with [ValidOn](https://msdn.microsoft.com/en-us/library/system.attributeusageattribute.validon(v=vs.110).aspx) = [AttributeTargets.Class](https://msdn.microsoft.com/en-us/library/system.attributetargets(v=vs.110).aspx) or [AttributeTargets.Method](https://msdn.microsoft.com/en-us/library/system.attributetargets(v=vs.110).aspx) and [Inherited](https://msdn.microsoft.com/en-us/library/system.attributeusageattribute.inherited(v=vs.110).aspx) = true not supported.
