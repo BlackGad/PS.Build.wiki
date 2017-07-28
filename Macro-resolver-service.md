@@ -1,5 +1,5 @@
 ## Description
-Macro resolver service helps to resolve different macro values in any string.
+Macro resolver service helps to resolve different macro values in any string. User can define it's own macro handler or even replace existing.
 
 ## Macro format
 Generic macro format is ```{key[.value][:format]}```
