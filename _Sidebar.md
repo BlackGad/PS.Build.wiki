@@ -45,4 +45,4 @@ Environment macro handler
 
 Time macro handler
 
-Uid macro handler
+[Uid macro handler](https://github.com/BlackGad/PS.Build/wiki/Uid-macro-handler)
