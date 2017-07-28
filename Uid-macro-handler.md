@@ -16,6 +16,9 @@ Options:
 Available uid formats could be discovered [here](https://msdn.microsoft.com/en-us/library/97af8hh4(v=vs.110).aspx#Anchor_2).
 
 #### Example:
-Source **```"New uid: {uid.new:N}"```** will be resolved to **```"New uid: 24F086851FC84B06B70B90246966570C"```**
+Source | Result
+-------|-------
+**```"New uid: {uid.new:N}"```** | **```"New uid: 24F086851FC84B06B70B90246966570C"```**
+**```"Empty uid: {uid.empty:N}"```** | **```"New uid: 00000000000000000000000000000000"```**
 
 Key and value are case insensetive. Format is case sensetive.
