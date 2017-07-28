@@ -19,7 +19,7 @@
     * Nuget explorer macro handler
     * Special directory macro handler
     * Environment macro handler
-    * Time macro handler
+    * [Time macro handler](https://github.com/BlackGad/PS.Build/wiki/Time-macro-handler)
     * [Uid macro handler](https://github.com/BlackGad/PS.Build/wiki/Uid-macro-handler)
 * [Roslyn compilation service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-compilation-service)
 * [Roslyn semantic model service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-semantic-model-service)
