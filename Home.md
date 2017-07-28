@@ -15,7 +15,7 @@
 * [Nuget explorer service](https://github.com/BlackGad/PS.Build/wiki/Nuget-explorer-service)
 * [Dynamic vault service](https://github.com/BlackGad/PS.Build/wiki/Dynamic-vault-service)
 * [Macro resolver service](https://github.com/BlackGad/PS.Build/wiki/Macro-resolver-service)
-    * Explorer macro handler
+    * [Explorer macro handler](https://github.com/BlackGad/PS.Build/wiki/Explorer-macro-handler)
     * Nuget explorer macro handler
     * Special directory macro handler
     * Environment macro handler
