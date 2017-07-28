@@ -103,6 +103,30 @@ Macro handler
   </tr>
 </table>
 
+### HandledMacro reference
+Macro handler handle result object.
+<table>
+  <tr>
+    <th width="45"></th>
+    <th>Name</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>Result</td>
+   <td>Successful result string<br/>
+        <b><i>Type : string</i></b>
+   </td>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>ValidationErrors</td>
+   <td>Failed result errors<br/>
+        <b><i>Type : ValidationResult[]</i></b>
+   </td>
+  </tr>
+</table>
+
 ## Requirements
 * [PS.Build](https://www.nuget.org/packages/PS.Build/) nuget package reference
 
