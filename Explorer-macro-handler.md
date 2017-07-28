@@ -1,5 +1,5 @@
 ## Description
-Current handler is a bridge between [Explorer service](https://github.com/BlackGad/PS.Build/wiki/Explorer-service) and [Macro resolver service](https://github.com/BlackGad/PS.Build/wiki/Macro-resolver-service).
+Explorer macro handler is a bridge between [Explorer service](https://github.com/BlackGad/PS.Build/wiki/Explorer-service) and [Macro resolver service](https://github.com/BlackGad/PS.Build/wiki/Macro-resolver-service).
 
 ## Technical information
 * **ID**: explorer
