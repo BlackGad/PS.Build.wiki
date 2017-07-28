@@ -16,8 +16,8 @@ Dynamic data vault service interface
       <dl>
         <dt>key : object</dt>
         <dd>Data key.</dd>
-        <dt>value : object</dt>
-        <dd>Data value.</dd>
+        <dt>Out value : object</dt>
+        <dd>Stores data value instance if exist.</dd>
         <dt>Returns : bool</dt>
         <dd>A return value indicates whether the data with specified key was stored.</dd>
       </dl>
@@ -30,7 +30,7 @@ Dynamic data vault service interface
       <dl>
         <dt>key : object</dt>
         <dd>Data key.</dd>
-        <dt>Out value : object</dt>
+        <dt>value : object</dt>
         <dd>Data value.</dd>
         <dt>Returns : object</dt>
         <dd>Data value for fluent interaction.</dd>
