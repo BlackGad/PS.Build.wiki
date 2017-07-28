@@ -6,12 +6,10 @@ Explorer macro handler is a bridge between [Explorer service](https://github.com
 * **Order**: 100
 
 ## Format
-To resolve any defined explorer [BuildProperty](https://github.com/BlackGad/PS.Build/wiki/Explorer-service#buildproperty-reference) use: **```{prop.<BuildProperty enumeration value>}```**
-#### Example:
-Source **```"Platform: {prop.configuration}"```** will be resolved to **```"Platform: Release"```** in release build and **```"Platform: Debug"```** in debug
 
-[BuildDirectory](https://github.com/BlackGad/PS.Build/wiki/Explorer-service#builddirectory-reference) could be resolved with: **```{dir.<BuildDirectory enumeration value>}```**
-#### Example:
-Source **```"Solution directory: {prop.solution}"```** will be resolved to **```"Solution directory: c:\Projects\Solution\"```** when solution located in c:\Projects\Solution\ folder.
+Data | Pattern | Example | Result
+-----|---------|---------|-------
+[Build property](https://github.com/BlackGad/PS.Build/wiki/Explorer-service#buildproperty-reference) | **```{prop.<BuildProperty>}```** | **```"Platform: {prop.configuration}"```** | **```"Platform: Release"```** or **```"Platform: Debug"```**
+[Build directory](https://github.com/BlackGad/PS.Build/wiki/Explorer-service#builddirectory-reference) | **```{dir.<BuildDirectory>}```** | **```"Directory: {prop.solution}"```** | **```"Directory: c:\Solution\"```** 
 
 All values are case insensetive.
