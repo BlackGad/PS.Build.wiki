@@ -26,7 +26,7 @@ Macro resolver service. Add possibility to resolve macro in strings.
       <dl>
         <dt>source : string</dt>
         <dd>Source string</dd>
-        <dt>errors : ValidationResult[]</dt>
+        <dt>Out errors : ValidationResult[]</dt>
         <dd>The errors that occurred during the input string processing</dd>
         <dt>Returns : string</dt>
         <dd></dd>
