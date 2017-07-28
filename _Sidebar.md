@@ -35,7 +35,7 @@
 [Roslyn syntax node service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-syntax-node-service)
 
 # Macro handlers
-Explorer macro handler
+[Explorer macro handler](https://github.com/BlackGad/PS.Build/wiki/Explorer-macro-handler)
 
 Nuget explorer macro handler
 
