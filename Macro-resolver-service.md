@@ -11,7 +11,7 @@ Every macro handler could have additional custom format elements.
 * Special directory macro handler
 * Environment macro handler
 * Time macro handler
-* Uid macro handler
+* [Uid macro handler](https://github.com/BlackGad/PS.Build/wiki/Uid-macro-handler)
 
 ### IMacroResolver reference
 Macro resolver service. Add possibility to resolve macro in strings.
