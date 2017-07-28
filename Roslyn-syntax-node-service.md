@@ -19,6 +19,11 @@ Gets syntax node for syntax associated with current adaptation attribute.
 * If attribute target was **Interface** node type will be [InterfaceDeclarationSyntax](http://www.coderesx.com/roslyn/html/5E368557.htm)
 * If attribute target was **Struct** node type will be [StructDeclarationSyntax](http://www.coderesx.com/roslyn/html/D5D313BB.htm)
 * If attribute target was **Enum member** node type will be [EnumMemberDeclarationSyntax](http://www.coderesx.com/roslyn/html/37BC7345.htm)
+* If attribute target was **Event property** node type will be [EventDeclarationSyntax](http://www.coderesx.com/roslyn/html/4D3BE18.htm)
+* If attribute target was **Indexer property** node type will be [IndexerDeclarationSyntax](http://www.coderesx.com/roslyn/html/4A80B83.htm)
+* If attribute target was **Property accessor** node type will be [AccessorDeclarationSyntax](http://www.coderesx.com/roslyn/html/79847D91.htm)
+
+
 ## Requirements
 * [Microsoft.CodeAnalysis.CSharp](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/) nuget package reference
 
