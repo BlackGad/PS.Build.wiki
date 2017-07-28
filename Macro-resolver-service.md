@@ -6,7 +6,7 @@ Generic macro format is ```{key[.value][:format]}```
 Every macro handler could have additional custom format elements.
 
 ## Built-in macro handlers
-* Explorer macro handler
+* [Explorer macro handler](https://github.com/BlackGad/PS.Build/wiki/Explorer-macro-handler)
 * Nuget explorer macro handler
 * Special directory macro handler
 * Environment macro handler
