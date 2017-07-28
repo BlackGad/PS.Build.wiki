@@ -14,6 +14,7 @@ Method called before MSBuild compile target.
 * [Artifactory service](https://github.com/BlackGad/PS.Build/wiki/Artifactory-service)
 * [Nuget explorer service](https://github.com/BlackGad/PS.Build/wiki/Nuget-explorer-service)
 * [Dynamic vault service](https://github.com/BlackGad/PS.Build/wiki/Dynamic-vault-service)
+* [Macro resolver service](https://github.com/BlackGad/PS.Build/wiki/Macro-resolver-service)
 * [Roslyn compilation service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-compilation-service)
 * [Roslyn semantic model service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-semantic-model-service)
 * [Roslyn syntax tree service](https://github.com/BlackGad/PS.Build/wiki/Roslyn-syntax-tree-service)
