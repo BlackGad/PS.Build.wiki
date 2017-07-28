@@ -30,7 +30,7 @@ Dynamic data vault service interface
       <dl>
         <dt>key : object</dt>
         <dd>Data key.</dd>
-        <dt>value : object</dt>
+        <dt>Out value : object</dt>
         <dd>Data value.</dd>
         <dt>Returns : object</dt>
         <dd>Data value for fluent interaction.</dd>
