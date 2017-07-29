@@ -17,7 +17,7 @@
 * [Macro resolver service](https://github.com/BlackGad/PS.Build/wiki/Macro-resolver-service)
     * [Explorer macro handler](https://github.com/BlackGad/PS.Build/wiki/Explorer-macro-handler)
     * Nuget explorer macro handler
-    * Special directory macro handler
+    * [Special directory macro handler](https://github.com/BlackGad/PS.Build/wiki/Special-directory-macro-handler)
     * [Environment macro handler](https://github.com/BlackGad/PS.Build/wiki/Environment-macro-handler)
     * [Time macro handler](https://github.com/BlackGad/PS.Build/wiki/Time-macro-handler)
     * [Uid macro handler](https://github.com/BlackGad/PS.Build/wiki/Uid-macro-handler)
