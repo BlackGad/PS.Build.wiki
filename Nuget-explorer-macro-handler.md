@@ -14,5 +14,13 @@ Options:
 * **ver** - package version
 * **id** - package id
 **Format** - available for **version** option relative to [Version.ToString()](https://msdn.microsoft.com/en-us/library/bff8h2e1(v=vs.110).aspx) method
+### Examples
+Source	|  Result
+--------|--------
+**```"{nuget.Newtonsoft.Json}"```** | **```"c:\solution\packages\Newtonsoft.Json.10.0.3\"```**
+**```"{nuget.Newtonsoft.Json@dir}"```** | **```"c:\solution\packages\Newtonsoft.Json.10.0.3\"```**
+**```"{nuget.Newtonsoft.Json@ver}"```** | **```"10.0.3"```**
+**```"{nuget.Newtonsoft.Json@ver:2}"```** | **```"10.0"```**
+**```"{nuget.Newtonsoft.Json@id}"```** | **```"Newtonsoft.Json"```**
 
 All values are case insensetive.
