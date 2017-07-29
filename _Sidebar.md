@@ -39,7 +39,7 @@
 
 Nuget explorer macro handler
 
-Special directory macro handler
+[Special directory macro handler](https://github.com/BlackGad/PS.Build/wiki/Special-directory-macro-handler)
 
 [Environment macro handler](https://github.com/BlackGad/PS.Build/wiki/Environment-macro-handler)
 
