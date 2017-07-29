@@ -19,6 +19,6 @@ Available uid formats could be discovered [here](https://msdn.microsoft.com/en-u
 Source | Result
 -------|-------
 **```{uid.new:N}```** | **```24F086851FC84B06B70B90246966570C```**
-**```uid.empty```** | **```00000000-0000-0000-0000-000000000000```**
+**```{uid.empty}```** | **```00000000-0000-0000-0000-000000000000```**
 
 Key and value are case insensetive. Format is case sensetive.
