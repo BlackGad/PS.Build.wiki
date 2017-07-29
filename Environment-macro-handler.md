@@ -2,7 +2,7 @@
 These macros will be translated by the macro handler into corresponding Windows OS environment variable values.
 
 ## Technical information
-* **ID**: env
+* **ID**: environment
 * **Order**: 100
 
 ## Format
