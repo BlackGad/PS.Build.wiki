@@ -9,7 +9,7 @@ Explorer macro handler is a bridge between [Explorer service](https://github.com
 
 Data | Pattern | Example | Result
 -----|---------|---------|-------
-[Build property](https://github.com/BlackGad/PS.Build/wiki/Explorer-service#buildproperty-reference) | **```{prop.<BuildProperty>}```** | **```"{prop.configuration}"```** | **```"Release"```** or **```"Debug"```**
-[Build directory](https://github.com/BlackGad/PS.Build/wiki/Explorer-service#builddirectory-reference) | **```{dir.<BuildDirectory>}```** | **```"{prop.solution}"```** | **```"c:\Solution\"```** 
+[Build property](https://github.com/BlackGad/PS.Build/wiki/Explorer-service#buildproperty-reference) | **```{prop.<BuildProperty>}```** | **```{prop.configuration}```** | **```Release```** or **```Debug```**
+[Build directory](https://github.com/BlackGad/PS.Build/wiki/Explorer-service#builddirectory-reference) | **```{dir.<BuildDirectory>}```** | **```{prop.solution}```** | **```c:\Solution\```** 
 
 All values are case insensetive.
