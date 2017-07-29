@@ -14,6 +14,6 @@ The list of special folder variables could be discovered [here](https://msdn.mic
 #### Example:
 Source | Result
 -------|-------
-**```"Admin tools: {sdir.AdminTools}"```** | **```"Admin tools: C:\Users\User\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Administrative Tools"```**
+**```{sdir.AdminTools}```** | **```C:\Users\User\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Administrative Tools```**
 
 Key and value are case insensetive.
