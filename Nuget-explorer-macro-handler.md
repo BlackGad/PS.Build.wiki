@@ -8,12 +8,14 @@ Nuget explorer macro handler is a bridge between [Nuget explorer service](https:
 ## Format
 
 Generic form: **```{nuget.<packageID>[@option][:format]}```**
+
 **packageID** - id of nuget package
 Options:
 * **dir** - package folder
 * **ver** - package version
 * **id** - package id
-**Format** - available for **version** option relative to [Version.ToString()](https://msdn.microsoft.com/en-us/library/bff8h2e1(v=vs.110).aspx) method
+
+**format** - available for **version** option relative to [Version.ToString()](https://msdn.microsoft.com/en-us/library/bff8h2e1(v=vs.110).aspx) method
 ### Examples
 Source	|  Result
 --------|--------
