@@ -7,7 +7,7 @@ Every macro handler could have additional custom format elements.
 
 ## Built-in macro handlers
 * [Explorer macro handler](https://github.com/BlackGad/PS.Build/wiki/Explorer-macro-handler)
-* Nuget explorer macro handler
+* [Nuget explorer macro handler](https://github.com/BlackGad/PS.Build/wiki/Nuget-explorer-macro-handler)
 * [Special directory macro handler](https://github.com/BlackGad/PS.Build/wiki/Special-directory-macro-handler)
 * [Environment macro handler](https://github.com/BlackGad/PS.Build/wiki/Environment-macro-handler)
 * [Time macro handler](https://github.com/BlackGad/PS.Build/wiki/Time-macro-handler)
