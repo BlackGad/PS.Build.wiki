@@ -37,7 +37,7 @@
 # Macro handlers
 [Explorer macro handler](https://github.com/BlackGad/PS.Build/wiki/Explorer-macro-handler)
 
-Nuget explorer macro handler
+[Nuget explorer macro handler](https://github.com/BlackGad/PS.Build/wiki/Nuget-explorer-macro-handler)
 
 [Special directory macro handler](https://github.com/BlackGad/PS.Build/wiki/Special-directory-macro-handler)
 
