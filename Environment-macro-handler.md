@@ -14,6 +14,6 @@ The list of environment variables could be discovered [here](https://ss64.com/nt
 #### Example:
 Source | Result
 -------|-------
-**```"Hovedrive: {env.HOMEDRIVE}"```** | **```"Hovedrive: c:"```**
+**```{env.HOMEDRIVE}```** | **```c:```**
 
 Key and value are case insensetive.
