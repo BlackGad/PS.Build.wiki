@@ -41,7 +41,7 @@ Nuget explorer macro handler
 
 Special directory macro handler
 
-Environment macro handler
+[Environment macro handler](https://github.com/BlackGad/PS.Build/wiki/Environment-macro-handler)
 
 [Time macro handler](https://github.com/BlackGad/PS.Build/wiki/Time-macro-handler)
 
