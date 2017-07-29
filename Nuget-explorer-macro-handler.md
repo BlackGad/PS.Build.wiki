@@ -19,10 +19,10 @@ Options:
 ### Examples
 Source	|  Result
 --------|--------
-**```"{nuget.Newtonsoft.Json}"```** | **```"c:\solution\packages\Newtonsoft.Json.10.0.3\"```**
-**```"{nuget.Newtonsoft.Json@dir}"```** | **```"c:\solution\packages\Newtonsoft.Json.10.0.3\"```**
-**```"{nuget.Newtonsoft.Json@ver}"```** | **```"10.0.3"```**
-**```"{nuget.Newtonsoft.Json@ver:2}"```** | **```"10.0"```**
-**```"{nuget.Newtonsoft.Json@id}"```** | **```"Newtonsoft.Json"```**
+**```{nuget.Newtonsoft.Json}```** | **```c:\solution\packages\Newtonsoft.Json.10.0.3\```**
+**```{nuget.Newtonsoft.Json@dir}```** | **```c:\solution\packages\Newtonsoft.Json.10.0.3\```**
+**```{nuget.Newtonsoft.Json@ver}```** | **```10.0.3```**
+**```{nuget.Newtonsoft.Json@ver:2}```** | **```10.0```**
+**```{nuget.Newtonsoft.Json@id}```** | **```Newtonsoft.Json```**
 
 All values are case insensetive.
