@@ -95,23 +95,27 @@ Shows all kinds of message log
 public class AdaptationAttribute : Attribute
 {
     #region Members
-    
+
     private void PreBuild(IServiceProvider provider)
     {
         var logger = (ILogger)provider.GetService(typeof(ILogger));
         logger.Debug("Debug from adaptation");
         try
         {
-            logger.Info("Info from adaptation");
-            logger.Warn("Warning from adaptation");
-            throw new Exception("Error from adaptation");
+            using(logger.IndentMessages())
+            {
+                logger.Info("Info from adaptation");
+                logger.Warn("Warning from adaptation");
+                throw new Exception("Error from adaptation");
+            }
         }
         catch (Exception e)
         {
             logger.Error(e.GetBaseException().Message);
+            Debugger.WriteLine(logger.HasErrors);
         }
     }
-    
+
     #endregion
 }
 ```
