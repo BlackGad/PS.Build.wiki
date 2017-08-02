@@ -5,9 +5,16 @@ Logger service allow produce MSBuild logs.
 Logger provider service.
 <table>
   <tr>
-    <th width=45></th>
+    <th width="45"></th>
     <th>Name</th>
     <th>Description</th>
+  </tr>
+  <tr>
+   <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
+   <td>HasErrors</td>
+   <td>Gets a value that indicates whether the task has logged any errors through this logging helper object.<br/>
+        <b><i>Type : bool</i></b>
+   </td>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
@@ -41,6 +48,16 @@ Logger provider service.
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
+    <td>IndentMessages</td>
+    <td>Adds indent to Info and Debug messages after call. Removes indent after Dispose.
+      <dl>
+        <dt>Returns : IDisposable</dt>
+        <dd>Indent controller.</dd>
+      </dl>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/method.jpeg"/></td>
     <td>Info</td>
     <td>Log generic build output message.
       <dl>
@@ -60,6 +77,7 @@ Logger provider service.
     </td>
   </tr>
 </table>
+
 
 ## Requirements
 * [PS.Build](https://www.nuget.org/packages/PS.Build/) nuget package reference
