@@ -12,7 +12,7 @@ Logger provider service.
   <tr>
    <td><img src="https://raw.githubusercontent.com/BlackGad/PS.Build/master/.Assets/property.jpeg"/></td>
    <td>HasErrors</td>
-   <td>Gets a value that indicates whether the task has logged any errors through this logging helper object.<br/>
+   <td>Gets a value that indicates whether the task has logged any errors through this logger. Scoped by your adaptation call.<br/>
         <b><i>Type : bool</i></b>
    </td>
   </tr>
