@@ -5,9 +5,9 @@
 * [Processing steps](https://github.com/BlackGad/PS.Build/wiki/Processing-steps)
 * [Adaptation methods invocation order](https://github.com/BlackGad/PS.Build/wiki/Method-invocation-order)
 * [Adaptation attribute](https://github.com/BlackGad/PS.Build/wiki/Adaptation-attribute)
+    * [Setup method](https://github.com/BlackGad/PS.Build/wiki/Setup-method)
     * [PreBuild method](https://github.com/BlackGad/PS.Build/wiki/PreBuild-method)
     * [PostBuild method](https://github.com/BlackGad/PS.Build/wiki/PostBuild-method)
-    * [Setup method](https://github.com/BlackGad/PS.Build/wiki/Setup-method)
 
 
 # Services
