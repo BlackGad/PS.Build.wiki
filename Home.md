@@ -7,6 +7,8 @@
 * [Adaptation attribute](https://github.com/BlackGad/PS.Build/wiki/Adaptation-attribute)
     * [PreBuild method](https://github.com/BlackGad/PS.Build/wiki/PreBuild-method)
     * [PostBuild method](https://github.com/BlackGad/PS.Build/wiki/PostBuild-method)
+    * [Setup method](https://github.com/BlackGad/PS.Build/wiki/Setup-method)
+
 
 # Services
 * [Logger service](https://github.com/BlackGad/PS.Build/wiki/Logger-service)
