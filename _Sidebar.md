@@ -9,6 +9,8 @@
 
 [Adaptation attribute](https://github.com/BlackGad/PS.Build/wiki/Adaptation-attribute)
 
+[Setup method](https://github.com/BlackGad/PS.Build/wiki/Setup-method)
+
 [PreBuild method](https://github.com/BlackGad/PS.Build/wiki/PreBuild-method)
 
 [PostBuild method](https://github.com/BlackGad/PS.Build/wiki/PostBuild-method)
